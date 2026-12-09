@@ -5,7 +5,18 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
+	<style>
+.personal-profile .personal-block { margin-top: 2rem; }
+.personal-profile .poster-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; align-items: start; }
+.personal-profile .poster-gallery a { display: block; border: 0; }
+.personal-profile .poster-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: contain; display: block; border-radius: 4px; background: rgba(144,144,144,.08); }
+.personal-profile .personal-caption { font-size: .85em; margin: .65rem 0 0; }
+.personal-profile .running-feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 280px); gap: 2rem; align-items: start; }
+.personal-profile .running-feature figure { margin: 0; }
+.personal-profile .running-feature img { width: 100%; height: auto; display: block; border-radius: 4px; }
+@media (max-width: 736px) { .personal-profile .poster-gallery { grid-template-columns: repeat(2, minmax(0,1fr)); } .personal-profile .running-feature { grid-template-columns: 1fr; gap: .75rem; } .personal-profile .running-feature figure { max-width: 280px; } }
+</style>
+</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
@@ -31,60 +42,35 @@
 								</header>
 
 							<!-- Content -->
-								<section>
-									<header class="main">
-										<h2>More About Me</h2>
-									</header>
-
-									<!-- Content -->
-									<h3>Academic Japanese Language Learning</h3>
-										<p>My largest interest outside business analytics is my learning of the Japanese Language. Below, I have outlined my biggest achievements in this space. I have included links for more information, available by clicking on the image. </p>
-										
-											
-<div class="posts">
-									<article>
-											<a href="http://hnf.jp/shogaku/english/" class="image"><img src="images/heiwa1.jpg" alt="" /></a>
-											<h4>Academic Scholarship for study abroad. </h4>
-											<p>In my third year of studies in DCU I received the opportunity to study abroad as a part of my course work in Japan. Along with my classmates, I was given the opportunity to apply for a scholarship. This scholarship is funded by a foundation in Japan, and given to only one student from DCU who will study in Japan. The awardance of this scholarship was based on academics performance along with contributions to the promotion of Japan in Ireland. I was awarded this scholarship for the year and also attended a conference for this foundation. </p>
-											
-										</article>
-										
-											<article>
-											<a href="https://www.jlpt.jp/e/" class="image"><img src="images/jlpt.jpg" alt="" /></a>
-											<h4>Japanese Language Proficiency Test (JLPT) N3 Achieved.</h4>
-											<p>I am very interested in languages and am fluent in the Japanese Language. I have achieved the Japanese Language Proficiency Test (JLPT) N3 level, which is the level at which you can work in Japan. I have completed a year abroad in Japan, as mentioned, which gave me great experience in the language. It also gave me a lot of confidence in speaking with others in a casual and professional environment. I also have a predicted 1.1 in my Japanese language modules for my final year grades. I hope to work and live in Japan working in business analytics. Ideally this would be in a foreign office of an Irish company.  </p>
-										</article>
-										
-										</div>
-										
-										
-<div>
-                
-									<hr class="major" />
-
-									<h3>Personal Interests</h3>
-							<p>I try to make the most of my free time, I like to do some physical activity, be creative and volunteer when I can. This involves my attendence at the gym, sewing and attempting to make my own clothing, along with volunteer work with Scouting Ireland. </p>
-								
-									
-								<div class="posts">
-									<article>
-											<a href="https://awesomewalls.ie/dublin/" class="image"><img src="images/hobby.jpg" alt="" /></a>
-											<h4>Hobbies</h4>
-											<p>I have a few hobbies outside of my academics, this includes physical activities and creative endeavours. I find being healthy very important and love doing physical activities, I go to the gym frequently during the week and have recently begun bouldering when I get the chance. I believe getting an hour of exercise is crucial to keeping a clear head and reducing my anxieties. I am also interested in sewing my clothing. I have the goal of only purchasing from second-hand establishments and creating new clothing from this. I am passionate about not purchasing from fast-fashion retailers.</p>
-											
-										</article>
-										
-											<article>
-											<a href="https://www.scouts.ie/" class="image"><img src="images/water.jpg" alt="" /></a>
-											<h4>Volunteer work</h4>
-											<p>I have been a member of Scouting Ireland since I was young. As a result, I have attended water-stations frequently at marathons and half-marathons. As I became more experienced, I volunteered as a mentor to younger Scout members. In Secondary School I was a Peer Mentor to 1st year students when I was in 4th year, which involved me and another mentor taking over a classroom of students to teach them about not being tolerant of bullying. </p>
-										</article>
-										
-										</div>
-										
-									
-
-								</section>
+<section class="personal-profile">
+  <header class="main"><h2>More About Me</h2></header>
+  <p>Outside of my professional and academic work, I enjoy combining creativity with my interests in languages, travel and long-distance running.</p>
+  <div class="personal-block">
+    <h3>International Experience &amp; Japanese</h3>
+    <p>During my International Business with Japanese degree at DCU, I was awarded a <a href="http://hnf.jp/shogaku/english/">scholarship</a> to spend a year studying in Japan. I also achieved <a href="https://www.jlpt.jp/e/">JLPT N3</a> in the Japanese Language Proficiency Test. Studying abroad strengthened my language skills, independence and understanding of different cultures, and remains an important part of my personal and professional perspective.</p>
+  </div>
+  <div class="personal-block">
+    <h3>Creative Design &amp; Music</h3>
+    <p>I enjoy designing gig posters and promotional visuals for my sister's band, The Burrows. It gives me an opportunity to experiment with typography, photography and layout while developing a consistent visual identity for different live events. It is a creative way to apply my interest in marketing and visual communication outside of work.</p>
+    <div class="poster-gallery" aria-label="Selected poster designs">
+      <a href="images/burrows-clancys.jpg" target="_blank" rel="noopener" aria-label="View full-size poster: The Burrows — Clancy's, Cork City"><img src="images/burrows-clancys.jpg" alt="The Burrows — Clancy's, Cork City" loading="lazy" /></a>
+      <a href="images/burrows-poor-relation.jpg" target="_blank" rel="noopener" aria-label="View full-size poster: The Burrows — The Poor Relation, Cork City"><img src="images/burrows-poor-relation.jpg" alt="The Burrows — The Poor Relation, Cork City" loading="lazy" /></a>
+      <a href="images/burrows-castle.jpg" target="_blank" rel="noopener" aria-label="View full-size poster: The Burrows — The Castle, Glanmire"><img src="images/burrows-castle.jpg" alt="The Burrows — The Castle, Glanmire" loading="lazy" /></a>
+      <a href="images/burrows-coppingers.jpg" target="_blank" rel="noopener" aria-label="View full-size poster: The Burrows — J.J. Coppinger's, Midleton"><img src="images/burrows-coppingers.jpg" alt="The Burrows — J.J. Coppinger's, Midleton" loading="lazy" /></a>
+    </div>
+    <p class="personal-caption">Selected promotional poster designs for The Burrows, 2026. Select a poster to view it in full.</p>
+  </div>
+  <div class="personal-block running-feature">
+    <div>
+      <h3>Long-Distance Running</h3>
+      <p>Running is a big part of my life outside of work. I enjoy training for races, setting new personal goals and challenging myself over longer distances, including half-marathons. It is a rewarding way to stay active, build consistency and make time for myself.</p>
+    </div>
+    <figure>
+      <img src="images/half-marathon.jpg" alt="Lauren holding her medal after completing a half-marathon" loading="lazy" />
+      <figcaption class="personal-caption">After completing a half-marathon.</figcaption>
+    </figure>
+  </div>
+</section>
 
 						</div>
 					</div>
