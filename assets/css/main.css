@@ -2601,3 +2601,17 @@ input[type="submit"].primary:hover,input[type="reset"].primary:hover,input[type=
 .contact-page .contact-location { margin:1.25rem 0; color:var(--text); }
 .contact-page .contact-location .icon { margin-right:.4rem; color:var(--accent-deep); }
 @media screen and (max-width:736px) { :root { --nav-width:min(16.5rem,calc(100vw - 3.5rem)); } .contact-page .contact-grid { grid-template-columns:1fr; } }
+
+/* Written professional case studies and project cards. */
+.professional-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:0 0 2rem; }
+.professional-grid article { display:flex; flex-direction:column; padding:1.2rem; border:1px solid var(--line); border-top:3px solid var(--accent); border-radius:8px; min-width:0; }
+.professional-grid article p { margin:0 0 .75rem; font-size:.92rem; }
+.professional-grid article .professional-type { color:var(--accent); font-size:.75rem; text-transform:uppercase; font-weight:650; letter-spacing:.06em; }
+.professional-grid article .professional-impact { color:var(--accent-deep); font-weight:650; }
+.professional-grid article .professional-skills { font-size:.82rem; color:var(--muted); }
+.professional-grid article .actions { margin:auto 0 0; padding-top:.35rem; }
+.professional-grid article .actions li { padding:0; }
+#main .professional-case { max-width:76ch; }
+.professional-case .professional-meta { color:var(--muted); font-size:.9rem; }
+.professional-case .professional-disclosure { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:1rem; margin-top:1.8rem; }
+@media (max-width:736px) { .professional-grid { grid-template-columns:1fr; } }
