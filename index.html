@@ -9,7 +9,37 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
+	<style>
+/* Compact circular portrait; keep the original photograph unchanged. */
+#banner .profile-portrait {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  width: clamp(180px, 24vw, 280px);
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 0 2em 3em;
+}
+#banner .profile-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+@media screen and (max-width: 736px) {
+  #banner .profile-portrait {
+    align-self: center;
+    width: 200px;
+    margin: 0 auto 2em;
+  }
+}
+</style>
+</head>
 	<body class="is-preload">
 
 		<!-- Wrapper -->
@@ -61,7 +91,7 @@
 										</div>
 										
 									</div>
-									<span class="image object">
+									<span class="image object profile-portrait">
 										<img src="images/Avatar.jpg" alt="Lauren McConnell" />
 									</span>
 								</section>
