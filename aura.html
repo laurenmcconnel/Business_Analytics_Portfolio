@@ -1,0 +1,187 @@
+<!DOCTYPE HTML>
+
+
+<html lang="en">
+	<head>
+		<title>Aura Audio Marketing Analytics | Lauren McConnell</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	<style>
+.case-study .eyebrow{font-size:.85em;letter-spacing:.08em;text-transform:uppercase;color:#466d85;font-weight:600;margin-bottom:.6em}
+.case-study h1{font-size:clamp(2em,4vw,3em);line-height:1.2;margin-bottom:.4em}
+.case-study .lead{font-size:1.13em;max-width:76ch}
+.case-study .metrics,.case-study .segments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;margin:1.5em 0 2em}
+.case-study .metric,.case-study .segment{padding:1.25em;background:#f4f7f9;border:1px solid #dce5ec;border-radius:6px;min-width:0}
+.case-study .metric strong{display:block;color:#244e69;font-size:2em;line-height:1.25}
+.case-study .metric span{display:block;margin-top:.4em}
+.case-study .segment h3{margin:0 0 .45em}
+.case-study .segment p{margin-bottom:.6em}
+.case-study .segment p:last-child{margin-bottom:0}
+.case-study .bar-track{background:#e5edf1;height:.65em;border-radius:4px;overflow:hidden;margin:.6em 0 1em}
+.case-study .bar-fill{display:block;background:#547e99;height:100%}
+.case-study h2{margin-top:1.6em}
+.case-study .note{border-left:3px solid #547e99;padding:.7em 1em;background:#f4f7f9;margin:1.4em 0 2em}
+.case-study .table-wrapper{overflow-x:auto}
+.case-study table{min-width:540px}
+.case-study table th,.case-study table td{padding:.7em}
+.case-study table tbody tr:first-child{background:#e8f1f5}
+.case-study .smallprint{font-size:.85em}
+@media(max-width:736px){.case-study .metrics,.case-study .segments{grid-template-columns:1fr}}
+.aura .metric,.aura .segment,.aura .note{background:#f7f3fa;border-color:#e4d8ee}.aura .metric strong,.aura .eyebrow{color:#71439a}.aura .bar-fill{background:#71439a}.aura .note{border-left-color:#71439a}.aura table tbody tr:first-child{background:#f3ebfa}
+</style>
+</head>
+	<body>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+							<!-- Header -->
+								<header id="header">
+									<a href="index.html" class="logo"><strong> Business &amp; Marketing Analytics Portfolio</strong> by Lauren McConnell</a>
+									<ul class="icons">
+									  	<li><a href="https://www.linkedin.com/in/laurenmccconnell/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
+									  	<li><a href="https://github.com/laurenmcconnel" class="icon brands fa-github"><span class="label">Github</span></a></li>
+										<li><a href='mailto:laurenmcconnell28@gmail.com' class="icon solid fa-envelope"> </a></li>
+										  
+										<li><a href='tel:+353870673957' class="icon solid fa-phone"> </a></li>
+										
+										<li><a href="LaurenMcConnell_CV.pdf" class="icon solid fa-file" target="_blank"> </a></li>
+			
+									</ul>
+								</header>
+
+							<section class="case-study aura">
+<header class="main">
+<p class="eyebrow">MSc Marketing · UCD Michael Smurfit Graduate Business School · 2025</p>
+<h1>Aura Audio: Marketing Analytics &amp; Customer Strategy</h1>
+<p class="lead">Using customer lifetime value, segmentation, channel economics and review analytics to balance premium brand positioning with mainstream growth.</p>
+</header>
+<p><strong>Module:</strong> MKT46150 – Consumer Insights &amp; Analytics<br>
+<strong>Project type:</strong> Individual academic assignment<br>
+<strong>Tools:</strong> Python, Google Colab, pandas, scikit-learn, Matplotlib, seaborn, NLTK VADER</p>
+<div class="metrics">
+<div class="metric"><strong>3</strong><span>Actionable customer segments</span></div>
+<div class="metric"><strong>74.5%</strong><span>Share of product contribution from Pro Line</span></div>
+<div class="metric"><strong>4.65 / 5</strong><span>Average Pro Line review rating</span></div>
+</div>
+<h2>The business challenge</h2>
+<p>Aura Audio faced a strategic choice between protecting its premium audiophile heritage and expanding its mainstream product range. My analysis investigated which customers generated lasting value, which channels justified marketing investment, and how product performance affected satisfaction and brand positioning.</p>
+<h2>My analytical approach</h2>
+<p>I explored and transformed a unified transaction-level teaching dataset covering sales, product attributes, marketing channels, customer characteristics and reviews. I then combined financial, behavioural and text analysis to develop an evidence-led strategy.</p>
+<div class="row"><div class="col-6 col-12-small"><h3>Customer analytics</h3><ul>
+<li>Calculated transaction contribution after product costs and applicable referral discounts.</li>
+<li>Created customer-level features including average order value, estimated lifetime value (CLV), purchase frequency and recency.</li>
+<li>Encoded categorical features, applied min-max scaling and explored K-means using the elbow method.</li>
+<li>Selected three segments for practical differentiation and profiled them using recency, frequency and monetary (RFM) analysis.</li>
+</ul></div><div class="col-6 col-12-small"><h3>Marketing and product analytics</h3><ul>
+<li>Compared contribution by referring channel, assumed marketing costs and first observed acquisition-channel CPA.</li>
+<li>Evaluated product-line contribution and differences in purchasing behaviour across customer segments.</li>
+<li>Used NLTK VADER compound sentiment scores, star ratings and word frequencies in low-rated reviews to identify product improvement opportunities.</li>
+</ul></div></div>
+<h2>Customer segmentation</h2>
+<p>The three personas captured different relationships between customer value, purchasing activity and retention risk. Estimated CLV was calculated at customer level using the case assumptions, including a 10% discount rate and allocated acquisition costs.</p>
+<div class="segments">
+<div class="segment"><h3>Major Silent Partners</h3><strong>€1,618 mean estimated CLV</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:89.9%"></span></div><p>High-value, quality-oriented but dormant customers with a strong Pro Line preference. Highest modelled churn risk (22.1%).</p><p><strong>Strategy:</strong> premium re-engagement and exclusive benefits.</p></div>
+<div class="segment"><h3>Value Seekers</h3><strong>€187 mean estimated CLV</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:10.4%"></span></div><p>Price-sensitive customers who prefer the Go Line, with lower average customer value.</p><p><strong>Strategy:</strong> value-led messaging and relevant upgrade opportunities.</p></div>
+<div class="segment"><h3>Brand Champions</h3><strong>€960 mean estimated CLV</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:53.3%"></span></div><p>Active, loyal customers with frequent purchases, Pro Line preference and the lowest modelled churn risk (8.3%).</p><p><strong>Strategy:</strong> retention, loyalty rewards and cross-selling.</p></div>
+</div><p class="smallprint">Customer-level means, rounded to the nearest euro. Bar scale: €0–€1,800. CLV is a model-based estimate, not realised future profit.</p>
+<h2>Marketing channel performance</h2>
+<p>ReviewSite generated the highest transaction contribution and had the lowest allocated CPA among paid channels. Search generated substantial contribution but required the largest marketing investment. Direct also performed well under the case assumption of no allocated marketing cost. I recommended testing a shift towards ReviewSite, Direct and Email, rather than treating historical attribution as proof of incremental returns.</p>
+<div class="table-wrapper"><table><caption>Channel economics under the assignment's financial assumptions</caption><thead><tr><th scope="col">Channel</th><th scope="col">Contribution</th><th scope="col">Allocated spend</th><th scope="col">Contribution less spend</th><th scope="col">Estimated CPA</th></tr></thead><tbody><tr><th scope="row">ReviewSite</th><td>€394,332</td><td>€10,000</td><td>€384,332</td><td>€43.10</td></tr>
+<tr><th scope="row">Search</th><td>€370,882</td><td>€80,000</td><td>€290,882</td><td>€258.06</td></tr>
+<tr><th scope="row">Direct</th><td>€285,837</td><td>€0</td><td>€285,837</td><td>€0 (assumed)</td></tr>
+<tr><th scope="row">Social</th><td>€256,666</td><td>€50,000</td><td>€206,666</td><td>€188.68</td></tr>
+<tr><th scope="row">Email</th><td>€252,848</td><td>€20,000</td><td>€232,848</td><td>€80.32</td></tr>
+<tr><th scope="row">Affiliate</th><td>€238,122</td><td>€60,000</td><td>€178,122</td><td>€340.91</td></tr></tbody></table></div>
+<p class="smallprint">Contribution groups transactions by their recorded referring channel; CPA uses the first observed referring channel for each customer. These measures are not causal ROI estimates. Direct has no separately allocated spend in the case; it is not necessarily cost-free.</p>
+<h2>Product profitability</h2>
+<p>The three Pro products generated around 74.5% of total product contribution, supporting a premium flagship strategy. The Go Line remains an important entry point for price-sensitive buyers.</p>
+<div class="bar-track" style="height:1.6em;display:flex" role="img" aria-label="Pro Line 74.5 percent, Go Line 25.5 percent of contribution"><span class="bar-fill" style="width:74.5%"></span><span style="display:block;width:25.5%;background:#c9b5df"></span></div>
+<p><strong style="color:#71439a">Pro Line 74.5%</strong> &nbsp; | &nbsp; Go Line 25.5%</p>
+<h2>Voice of the customer</h2>
+<p>Star ratings and text sentiment told different stories. The premium line received higher average star ratings, while the entry-level line had more positive VADER compound scores. Rather than relying on sentiment alone, I examined the language used in low-rated reviews to identify potential problems with sound, battery life and pairing.</p>
+<div class="row"><div class="col-6 col-12-small">
+<h3>Average star rating (out of 5)</h3><strong>Pro Line · 4.65</strong><div class="bar-track"><span class="bar-fill" style="width:93%"></span></div><strong>Go Line · 3.98</strong><div class="bar-track"><span class="bar-fill" style="width:79.6%;background:#a98bc4"></span></div>
+</div><div class="col-6 col-12-small"><h3>Average VADER compound score</h3><strong>Go Line · 0.691</strong><div class="bar-track"><span class="bar-fill" style="width:84.55%;background:#a98bc4"></span></div><strong>Pro Line · 0.461</strong><div class="bar-track"><span class="bar-fill" style="width:73.05%"></span></div><p class="smallprint">Full sentiment scale: −1 to +1; bars start at −1.</p></div></div>
+<div class="note"><strong>Key insight:</strong> Positive wording does not necessarily mean high satisfaction. Comparing ratings and review text can uncover unmet expectations that a single metric misses.</div>
+<h2>Strategic recommendations</h2>
+<ol><li><strong>Protect premium brand equity:</strong> position Pro Line as the flagship, strengthen quality and premium support, and re-engage valuable dormant customers.</li>
+<li><strong>Improve Go Line performance:</strong> prioritise sound quality, battery reliability and connectivity before expanding promotional activity.</li>
+<li><strong>Rebalance acquisition spend:</strong> test incremental investment in efficient channels and review high-cost Search, Social and Affiliate campaigns.</li>
+<li><strong>Build customer value:</strong> introduce differentiated retention, loyalty and upgrade journeys for the three segments.</li></ol>
+<h2>Proposed implementation roadmap</h2>
+<div class="segments"><div class="segment"><h3>0–3 months</h3><p>Test budget reallocation, launch re-engagement initiatives and investigate Go Line performance issues.</p></div><div class="segment"><h3>3–6 months</h3><p>Introduce product improvements and targeted messaging aligned with customer segments.</p></div><div class="segment"><h3>6–12 months</h3><p>Relaunch the improved Go Line, introduce loyalty and upgrade programmes, and monitor reviews and commercial KPIs.</p></div></div>
+<h2>Reflection &amp; limitations</h2>
+<p>This project demonstrated how quantitative and qualitative evidence can be combined to inform marketing strategy. The estimated CLV depends on modelled churn and financial assumptions, and the referring-channel attribution does not capture earlier touchpoints or prove causality. K-means profiles are exploratory and require validation. Review text is available for only a subset of transactions, and lexicon-based sentiment may miss context. I would audit transaction identifiers and weighting, validate customer-level estimates, and use controlled tests before implementing changes.</p>
+<p class="smallprint"><strong>Academic context:</strong> Individual MSc assignment, 2025. All figures are rounded aggregate outputs from my notebook, not verified business outcomes. No underlying customer records, original notebook outputs or restricted teaching material are reproduced.</p>
+<ul class="actions"><li><a href="portfolio.html" class="button">Back to portfolio</a></li></ul></section>
+
+						</div>
+					</div>
+
+							<!-- Sidebar -->
+					<div id="sidebar">
+						<div class="inner">
+
+							<!-- Menu -->
+								<nav id="menu">
+<header class="major"><h2>Menu</h2></header>
+<ul>
+<li><a href="index.html">About Me</a></li>
+<li><a href="portfolio.html">Portfolio Overview</a></li>
+<li><span class="opener">MSc Marketing – UCD Smurfit (2026)</span><ul>
+<li><a href="allianz.html">Allianz – Customer Analytics</a></li>
+<li><a href="aura.html">Aura Audio – Marketing Analytics</a></li>
+</ul></li>
+<li><span class="opener">BBS International – DCU (2024)</span><ul>
+<li><a href="python.html">Job Change Analysis in Python</a></li>
+<li><a href="sql.html">Sales Analysis with SQL</a></li>
+<li><a href="powerbi.html">Global Superstore Analysis in Power BI</a></li>
+<li><a href="kcluster.html">Customer Segmentation – K-Means</a></li>
+<li><a href="tableau.html">COVID-19 Analysis in Tableau</a></li>
+</ul></li>
+<li><a href="media.html">Media</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="more.html">More About Me</a></li>
+</ul></nav>
+							<!-- Section Get in touch -->
+								<section>
+									<header class="major">
+										<h2>Contact</h2>
+									</header>
+									<p>Please feel free to contact me via the methods below.</p>
+									<ul class="icons">
+									  
+									 
+										<li><a href='mailto:laurenmcconnell28@gmail.com' class="icon solid fa-envelope">  laurenmcconnell28@gmail.com </a></li>
+										  
+										<li><a href='tel:+353870673957' class="icon solid fa-phone">  +353 87 067 3957 </a></li>
+										
+										<li class="icon solid fa-home">  Meath, Ireland </li>
+										<br>
+										<br>
+											<li><a href="https://www.linkedin.com/in/laurenmccconnell/" class="icon brands fa-linkedin"><span class="label">Linkedin</span> </a></li>
+									  	<li><a href="https://github.com/laurenmcconnel" class="icon brands fa-github"><span class="label">Github</span> </a></li>
+									</ul>
+								</section>
+
+						</div>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
