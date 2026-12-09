@@ -2579,3 +2579,25 @@ input[type="submit"].primary:hover,input[type="reset"].primary:hover,input[type=
   .home-intro .home-kicker { font-size:.75rem; }
   #main .home-intro h1 { font-size:1.75rem; }
 }
+
+/* Simplified navigation and dedicated contact page. */
+:root { --nav-width: 16.5rem; }
+#sidebar > .inner { padding-top:2rem; }
+#menu header.major > h2 { font-size:1.04rem; letter-spacing:0; margin-bottom:1rem; }
+#menu > ul > li { border-top:0; padding:0; margin:.2rem 0; }
+#menu > ul > li > a, #menu > ul > li > .opener { padding:.65rem .6rem; font-size:.92rem; }
+#menu > ul > li > .opener { padding-right:1.7rem; }
+#menu ul span.opener:before { top:.85rem; right:.6rem; }
+#menu > ul > li > ul { border-left:1px solid var(--line); margin:.15rem 0 .4rem .65rem; padding-left:.55rem; }
+#menu > ul > li > ul a { padding:.45rem .45rem; }
+#menu ul a[aria-current="page"] { color:var(--accent-deep); background:#e2ebf2; font-weight:650; }
+.contact-page .contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; max-width:52rem; margin:1.25rem 0; }
+.contact-page .contact-card { display:flex; align-items:center; gap:1rem; padding:1.15rem; min-width:0; border:1px solid var(--line); border-radius:8px; color:var(--text); background:#fff; }
+.contact-page .contact-card:hover { background:var(--soft); border-color:#a9c5d6; }
+.contact-page .contact-card > .icon { flex:0 0 2.5rem; width:2.5rem; height:2.5rem; line-height:2.5rem; text-align:center; background:#e5edf3; border-radius:7px; color:var(--accent-deep); }
+.contact-page .contact-card > span:last-child { min-width:0; }
+.contact-page .contact-card strong,.contact-page .contact-card > span:last-child > span { display:block; overflow-wrap:anywhere; }
+.contact-page .contact-card > span:last-child > span { font-size:.9rem; }
+.contact-page .contact-location { margin:1.25rem 0; color:var(--text); }
+.contact-page .contact-location .icon { margin-right:.4rem; color:var(--accent-deep); }
+@media screen and (max-width:736px) { :root { --nav-width:min(16.5rem,calc(100vw - 3.5rem)); } .contact-page .contact-grid { grid-template-columns:1fr; } }
