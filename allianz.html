@@ -1,0 +1,173 @@
+<!DOCTYPE HTML>
+
+
+<html lang="en">
+	<head>
+		<title>Allianz Customer Analytics | Lauren McConnell</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	<style>
+.case-study .eyebrow{font-size:.85em;letter-spacing:.08em;text-transform:uppercase;color:#466d85;font-weight:600;margin-bottom:.6em}
+.case-study h1{font-size:clamp(2em,4vw,3em);line-height:1.2;margin-bottom:.4em}
+.case-study .lead{font-size:1.13em;max-width:76ch}
+.case-study .metrics,.case-study .segments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;margin:1.5em 0 2em}
+.case-study .metric,.case-study .segment{padding:1.25em;background:#f4f7f9;border:1px solid #dce5ec;border-radius:6px;min-width:0}
+.case-study .metric strong{display:block;color:#244e69;font-size:2em;line-height:1.25}
+.case-study .metric span{display:block;margin-top:.4em}
+.case-study .segment h3{margin:0 0 .45em}
+.case-study .segment p{margin-bottom:.6em}
+.case-study .segment p:last-child{margin-bottom:0}
+.case-study .bar-track{background:#e5edf1;height:.65em;border-radius:4px;overflow:hidden;margin:.6em 0 1em}
+.case-study .bar-fill{display:block;background:#547e99;height:100%}
+.case-study h2{margin-top:1.6em}
+.case-study .note{border-left:3px solid #547e99;padding:.7em 1em;background:#f4f7f9;margin:1.4em 0 2em}
+.case-study .table-wrapper{overflow-x:auto}
+.case-study table{min-width:540px}
+.case-study table th,.case-study table td{padding:.7em}
+.case-study table tbody tr:first-child{background:#e8f1f5}
+.case-study .smallprint{font-size:.85em}
+@media(max-width:736px){.case-study .metrics,.case-study .segments{grid-template-columns:1fr}}
+</style>
+</head>
+	<body>
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+							<!-- Header -->
+								<header id="header">
+									<a href="index.html" class="logo"><strong> Business &amp; Marketing Analytics Portfolio</strong> by Lauren McConnell</a>
+									<ul class="icons">
+									  	<li><a href="https://www.linkedin.com/in/laurenmccconnell/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
+									  	<li><a href="https://github.com/laurenmcconnel" class="icon brands fa-github"><span class="label">Github</span></a></li>
+										<li><a href='mailto:laurenmcconnell28@gmail.com' class="icon solid fa-envelope"> </a></li>
+										  
+										<li><a href='tel:+353870673957' class="icon solid fa-phone"> </a></li>
+										
+										<li><a href="LaurenMcConnell_CV.pdf" class="icon solid fa-file" target="_blank"> </a></li>
+			
+									</ul>
+								</header>
+
+							<section class="case-study">
+<header class="main">
+<p class="eyebrow">MSc Marketing · UCD Michael Smurfit Graduate Business School · 2026</p>
+<h1>Allianz: Customer Segmentation &amp; Conversion Prediction</h1>
+<p class="lead">Improving T&amp;B customer acquisition through machine learning, customer analytics and evidence-led marketing recommendations.</p>
+</header>
+<p><strong>Module:</strong> MKT46240 – Advanced Analytics &amp; Big Data<br>
+<strong>Project type:</strong> Individual academic case study<br>
+<strong>Tools:</strong> Python, Google Colab, pandas, scikit-learn, Matplotlib</p>
+<div class="metrics">
+<div class="metric"><strong>3</strong><span>Policyholder segments</span></div>
+<div class="metric"><strong>0.824</strong><span>ROC-AUC on unseen quotations</span></div>
+<div class="metric"><strong>78.8%</strong><span>Holdout converter recall</span></div>
+</div>
+<h2>The business challenge</h2>
+<p>The case examined an online motor insurance channel with a substantially lower quotation-to-purchase conversion rate than comparable channels. My objective was to understand its existing policyholders, identify useful customer segments and evaluate which predictive model could best support a customer acquisition strategy.</p>
+<h2>My approach</h2>
+<p>I independently completed the analytical workflow, using the CRISP-DM framework to move from business understanding through data preparation, modelling, evaluation and recommendations.</p>
+<div class="row">
+<div class="col-6 col-12-small"><h3>Data preparation</h3><ul>
+<li>Combined quotation and regional data for conversion modelling, and policy and regional data for segmentation.</li>
+<li>Standardised inconsistent categories, corrected invalid dates and derived customer and vehicle ages.</li>
+<li>Resolved repeated quotation records and excluded outcome-related variables to reduce data leakage.</li>
+</ul></div>
+<div class="col-6 col-12-small"><h3>Model development</h3><ul>
+<li>Standardised six policyholder features and compared K-means solutions for two to eight clusters.</li>
+<li>Compared logistic regression, CART, support vector machines and a neural network using five-fold stratified cross-validation.</li>
+<li>Fitted preprocessing within each training pipeline, reserving 20% of unique quotations for final holdout evaluation.</li>
+</ul></div>
+</div>
+<h2>Customer segmentation</h2>
+<p>I selected a three-cluster solution because it offered more actionable differentiation than two clusters while retaining similar silhouette separation (0.219 compared with 0.231). The moderate silhouette scores suggest that the groups are useful descriptive profiles rather than perfectly separated categories.</p>
+<div class="segments">
+<div class="segment"><h3>Emerging customers</h3><strong>22.0% of policies</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:22%"></span></div><p>Younger customers with shorter tenure and lower policy value.</p></div>
+<div class="segment"><h3>Core customers</h3><strong>48.7% of policies</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:48.7%"></span></div><p>The largest group, characterised by established tenure and moderate premiums.</p></div>
+<div class="segment"><h3>Premium customers</h3><strong>29.3% of policies</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:29.3%"></span></div><p>Longer-tenure customers with higher policy and vehicle values.</p></div>
+</div>
+<p class="smallprint">Aggregate segment shares from my academic analysis; bars use a common 0–100% scale.</p>
+<h2>Predictive modelling</h2>
+<p>With conversion as the minority outcome, accuracy alone was misleading. I used ROC-AUC as the primary model-selection measure and compared recall, precision and F1 to assess the practical cost of missed converters and unnecessary interventions.</p>
+<div class="table-wrapper"><table>
+<caption>Five-fold cross-validation results on the training set</caption>
+<thead><tr><th scope="col">Model</th><th scope="col">ROC-AUC</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th></tr></thead>
+<tbody>
+<tr><th scope="row">Logistic regression</th><td>0.780</td><td>0.288</td><td>0.765</td><td>0.418</td></tr>
+<tr><th scope="row">Support vector machine</th><td>0.780</td><td>0.298</td><td>0.760</td><td>0.428</td></tr>
+<tr><th scope="row">Decision tree (CART)</th><td>0.772</td><td>0.265</td><td>0.752</td><td>0.391</td></tr>
+<tr><th scope="row">Neural network</th><td>0.748</td><td>0.288</td><td>0.056</td><td>0.087</td></tr>
+<tr><th scope="row">Majority-class baseline</th><td>0.500</td><td>0.000</td><td>0.000</td><td>0.000</td></tr>
+</tbody></table></div>
+<p>I selected logistic regression for its joint-best ROC-AUC, slightly higher recall than SVM and greater interpretability. On the untouched holdout of 680 quotations, it achieved ROC-AUC of 0.824, recall of 0.788, precision of 0.302 and F1 of 0.437. At a threshold of 0.50, it identified 78 of 99 actual converters.</p>
+<h2>Key findings</h2>
+<p>The strongest substantive predictors included requested cover type, customer age, vehicle age and quotation timing. These associations provide hypotheses for further investigation; they do not establish causal effects.</p>
+<div class="note"><strong>Reducing the information required:</strong> A three-feature conversion model using cover type, customer age and vehicle age achieved a cross-validated ROC-AUC of 0.770 versus 0.780 for the full model, retaining 96.2% of discrimination above chance. A five-feature segmentation solution reproduced 96.0% of original assignments (adjusted Rand index: 0.885).</div>
+<h2>Recommendations</h2>
+<ol>
+<li><strong>Improve quotation usability:</strong> test clearer wording, progress indicators, save-and-return functionality and access to human support.</li>
+<li><strong>Investigate process friction:</strong> monitor incomplete quotations, premium calculation errors and abandonment points before testing journey improvements.</li>
+<li><strong>Use propensity scores to support marketing:</strong> test reminders and assistance with human oversight rather than automatic eligibility, pricing or exclusion decisions.</li>
+<li><strong>Adapt channel strategy to customer needs:</strong> evaluate different combinations of digital self-service, education and assisted support.</li>
+</ol>
+<h2>Reflection &amp; limitations</h2>
+<p>The project demonstrated how descriptive and predictive analytics can inform customer acquisition strategy. The model was evaluated on historical, disguised teaching data, not deployed at Allianz. Before operational use, I would validate performance on new data, assess fairness and privacy implications, review calibration and monitor drift. The recommended changes would require controlled testing to establish their impact.</p>
+<p class="smallprint"><strong>Academic context:</strong> Individual analysis based on <em>Allianz: Optimizing Customer Acquisition Strategy Using Machine Learning</em> (Brié et al., 2022, Vlerick Business School / Ivey Publishing). Only summary findings from my own analysis are presented; the licensed teaching case, underlying data and original notebook outputs are not redistributed.</p>
+<ul class="actions"><li><a href="portfolio.html" class="button">Back to portfolio</a></li></ul>
+</section>
+
+						</div>
+					</div>
+
+							<!-- Sidebar -->
+					<div id="sidebar">
+						<div class="inner">
+
+							<!-- Menu -->
+								<nav id="menu" aria-label="Portfolio navigation">
+<header class="major"><h2>Menu</h2></header>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="portfolio.html">All Projects</a></li>
+<li><span class="opener">Professional Projects</span><ul>
+<li><a href="golf-automation.html">Golf Market Builder &amp; QA</a></li>
+<li><a href="settlement-checker.html">Partial Settlement Checker</a></li>
+<li><a href="itf-analysis.html">ITF Root Cause Analysis</a></li>
+</ul></li>
+<li><span class="opener active">MSc Projects</span><ul>
+<li><a href="allianz.html" aria-current="page">Allianz – Customer Analytics</a></li>
+<li><a href="aura.html">Aura Audio – Marketing Analytics</a></li>
+<li><a href="tinder.html">Tinder × Instax – Marketing Strategy</a></li>
+<li><a href="lumi.html">LUMI – Digital Retailing</a></li>
+</ul></li>
+<li><span class="opener">Undergraduate Projects</span><ul>
+<li><a href="python.html">Job Change Analysis – Python</a></li>
+<li><a href="sql.html">Sales Analysis – SQL</a></li>
+<li><a href="powerbi.html">Global Superstore – Power BI</a></li>
+<li><a href="kcluster.html">Customer Segmentation</a></li>
+<li><a href="tableau.html">COVID-19 Analysis – Tableau</a></li>
+</ul></li>
+<li><a href="more.html">More About Me</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+						</div>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

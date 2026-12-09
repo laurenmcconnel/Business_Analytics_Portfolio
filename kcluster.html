@@ -1,7 +1,7 @@
 
 <html>
 	<head>
-		<title>Business Analytics Portfolio by Lauren McConnell</title>
+		<title>Business &amp; Marketing Analytics Portfolio by Lauren McConnell</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -17,12 +17,11 @@
 
 								<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong> Business Analytics Portfolio</strong> by Lauren McConnell</a>
+									<a href="index.html" class="logo"><strong> Business &amp; Marketing Analytics Portfolio</strong> by Lauren McConnell</a>
 									<ul class="icons">
 									  	<li><a href="https://www.linkedin.com/in/laurenmccconnell/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
 									  	<li><a href="https://github.com/laurenmcconnel" class="icon brands fa-github"><span class="label">Github</span></a></li>
-										<li><a href="https://twitter.com/laurennmcconnel" class="icon brands fa-twitter"><span class="label">x-Twitter</span></a></li>
-										<li><a href='mailto:lauren.mcconnell9@mail.dcu.ie' class="icon solid fa-envelope"> </a></li>
+										<li><a href='mailto:laurenmcconnell28@gmail.com' class="icon solid fa-envelope"> </a></li>
 										  
 										<li><a href='tel:+353870673957' class="icon solid fa-phone"> </a></li>
 										
@@ -34,36 +33,36 @@
 							<!-- Content -->
 								<section>
 									<header class="main">
-										<h2>Customer Segment Analysis with k-Means Clustering</h2>
+										<h2>Customer Segment Analysis with K-Means Clustering</h2>
 									</header>
 
 									
-									<p>I participated in a group project with five others where we analysed the use of unsupervised learning in customer segmentation. We imported a Dataset from GitHub and cleaned it, used feature engineering and chose an unsupervised learning model to group the data. We chose to use K-Means Clustering to group them based on RFM analysis. We then outlined our findings and the limitations of the model. We used python IDE for our analysis.</p>
+									<p>I participated in a group project with five others exploring unsupervised learning for customer segmentation. We imported a dataset from GitHub, cleaned it, applied feature engineering and used k-means clustering to group customers based on recency, frequency and monetary (RFM) analysis. We then evaluated our findings and the limitations of the model using Python.</p>
 										
 							
 	<div class="row">
 											<div class="col-6 col-12-small">
 
 									<h3>Data Preprocessing</h3>
-									<p>We converted our database to a pandas data frame and removed outliers and impossible values. We then used z-score and interquartile range to make the data more accurate. We then removed any duplicate entries, as this could result in errors in the clustering accuracy. We then created a correlation matrix to help avoid misinterpretation of our data.</p>
+									<p>We converted the dataset into a pandas DataFrame and removed outliers, impossible values and duplicate entries. We used z-scores and the interquartile range to identify outliers, and created a correlation matrix to help interpret relationships in the data.</p>
 											</div>
 											
 											<div class="col-6 col-12-small">
 												<h3>Feature Engineering</h3>
-												<p>Once the data has been cleaned, we move onto feature engineering, we will use Recency, Frequency and Monetary (RFM) analysis. we will need to create features measuring the time since the last transaction for each customer ID (Recency), total transactions for each customer ID (Frequency) and total spent for each customer ID (Monetary).</p>
+												<p>After cleaning the data, we applied RFM feature engineering. For each customer ID, we calculated the time since the last transaction (recency), the total number of transactions (frequency) and the total amount spent (monetary value).</p>
 											</div>
 										
 										</div>
 									
 
 									<h3>Unsupervised Machine Learning Model: K-Means Clustering</h3>
-									<p>We used customer behavioural data to group customers based on similarities. First, the optimal number of clusters needed to be found, we used the elbow method for this and identified 3 as optimal. Using the optimal number of clusters we can fit the k-means model to our standardised data set. This will group each customer in one of the 3 clusters, we take these cluster labels and add them to the RFM tables to begin visualizing the clusters.</p>
+									<p>We used customer behavioural data to group customers according to their similarities. The elbow method suggested three clusters as the optimal number. We fitted the k-means model to the standardised dataset, assigned each customer to one of the three clusters and added the cluster labels to the RFM table to visualise the results.</p>
 
 	<div class="row">
 											<div class="col-6 col-12-small">
 
 									<h3>Findings</h3>
-									<p>We used boxplots to analyse our RFM groupings. Clustered by Recency, Frequency and Monetary. This allowed us to identify three groups of consumers, once-off buyers (0), customers (1) and very loyal customers (2). This is very clearly seen in the 'Frequency and Monetary cluster graphs as clusters '2' are spending the most money and visit the site most frequently (Appendix 1). We reccommend that the business focus efforts on the loyal customers of those in the very loyal customers category in order to maintain their support. We also reccommend that they may need to put in place discounts for group purchases to encourage once off buyers to purchase more.</p>
+									<p>We used box plots to analyse the RFM clusters and identified three customer groups: one-off buyers (0), customers (1) and highly loyal customers (2). The frequency and monetary plots show that customers in cluster 2 spent the most and transacted most frequently (Appendix 1). We recommended focusing retention efforts on highly loyal customers and considering discounts for group purchases to encourage repeat purchases among one-off buyers.</p>
 											</div>
 											
 											<div class="col-6 col-12-small">
@@ -92,51 +91,33 @@
 						<div class="inner">
 
 							<!-- Menu -->
-								<nav id="menu">
-									<header class="major">
-										<h2>Menu</h2>
-									</header>
-									<ul>
-										<li><a href="index.html">About Me</a></li>
-										<li>
-											<span class="opener">Portfolio</span>
-											<ul>
-											  <li><a href="portfolio.html">Portfolio Overview</a></li>
-												<li><a href="python.html">Job Change Analysis in Python</a></li>
-												<li><a href="sql.html">Sales Analysis with SQL</a></li>
-												<li><a href="powerbi.html">Global Superstore Analysis in Power BI - Group Collaboration</a></li>
-												<li><a href="kcluster.html">Customer Segment Analysis with k-means clustering</a></li>
-												<li><a href='tableau.html'>Global COVID-19 Measures Analysis Visualisation in Tableau</a></li>
-												
-											</ul>
-										</li>
-<li><a href="media.html">Media</a></li>
-<li><a href="blog.html">Blog</a></li>
+								<nav id="menu" aria-label="Portfolio navigation">
+<header class="major"><h2>Menu</h2></header>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="portfolio.html">All Projects</a></li>
+<li><span class="opener">Professional Projects</span><ul>
+<li><a href="golf-automation.html">Golf Market Builder &amp; QA</a></li>
+<li><a href="settlement-checker.html">Partial Settlement Checker</a></li>
+<li><a href="itf-analysis.html">ITF Root Cause Analysis</a></li>
+</ul></li>
+<li><span class="opener">MSc Projects</span><ul>
+<li><a href="allianz.html">Allianz – Customer Analytics</a></li>
+<li><a href="aura.html">Aura Audio – Marketing Analytics</a></li>
+<li><a href="tinder.html">Tinder × Instax – Marketing Strategy</a></li>
+<li><a href="lumi.html">LUMI – Digital Retailing</a></li>
+</ul></li>
+<li><span class="opener active">Undergraduate Projects</span><ul>
+<li><a href="python.html">Job Change Analysis – Python</a></li>
+<li><a href="sql.html">Sales Analysis – SQL</a></li>
+<li><a href="powerbi.html">Global Superstore – Power BI</a></li>
+<li><a href="kcluster.html" aria-current="page">Customer Segmentation</a></li>
+<li><a href="tableau.html">COVID-19 Analysis – Tableau</a></li>
+</ul></li>
+<li><a href="more.html">More About Me</a></li>
 <li><a href="contact.html">Contact</a></li>
-<li><a href="more.html">More about me</a></li>
-											
-											</nav>
-							<!-- Section Get in touch -->
-								<section>
-									<header class="major">
-										<h2>Contact</h2>
-									</header>
-									<p>Please feel free to contact me via the methods below.</p>
-									<ul class="icons">
-									  
-									 
-										<li><a href='mailto:lauren.mcconnell9@mail.dcu.ie' class="icon solid fa-envelope">  lauren.mcconnell9@mail.dcu.ie </a></li>
-										  
-										<li><a href='tel:+353870673957' class="icon solid fa-phone">  (087) 067-3957 </a></li>
-										
-										<li class="icon solid fa-home">  Meath, Ireland </li>
-										<br>
-										<br>
-											<li><a href="https://www.linkedin.com/in/laurenmccconnell/" class="icon brands fa-linkedin"><span class="label">Linkedin</span> </a></li>
-									  	<li><a href="https://github.com/laurenmcconnel" class="icon brands fa-github"><span class="label">Github</span> </a></li>
-										<li><a href="https://twitter.com/laurennmcconnel" class="icon brands fa-twitter"><span class="label">x-Twitter</span> </a></li>
-									</ul>
-								</section>
+</ul>
+</nav>
 
 						</div>
 					</div>
