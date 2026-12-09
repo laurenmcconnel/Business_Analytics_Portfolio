@@ -3,22 +3,21 @@
 
 <html>
 	<head>
-	  <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 	  
 		<title>Business Analytics Portfolio by Lauren McConnell</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 	<style>
-/* Compact circular portrait; keep the original photograph unchanged. */
+#banner .content1 { flex: 1 1 0; min-width: 0; }
 #banner .profile-portrait {
   flex: 0 0 auto;
   align-self: flex-start;
-  width: clamp(180px, 24vw, 280px);
-  height: auto;
+  display: block;
+  width: 280px;
+  height: 280px;
   min-height: 0;
   max-height: none;
-  aspect-ratio: 1 / 1;
   border-radius: 50%;
   overflow: hidden;
   margin: 0 0 2em 3em;
@@ -29,18 +28,20 @@
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center;
 }
-@media screen and (max-width: 736px) {
+@media screen and (orientation: portrait), screen and (max-width: 736px) {
+  #banner { flex-direction: column-reverse; }
+  #banner .content1 { flex: 0 0 auto; width: 100%; }
   #banner .profile-portrait {
     align-self: center;
     width: 200px;
+    height: 200px;
     margin: 0 auto 2em;
   }
 }
 </style>
 </head>
-	<body class="is-preload">
+	<body>
 
 		<!-- Wrapper -->
 			<div id="wrapper">
@@ -91,7 +92,7 @@
 										</div>
 										
 									</div>
-									<span class="image object profile-portrait">
+									<span class="image profile-portrait">
 										<img src="images/Avatar.jpg" alt="Lauren McConnell" />
 									</span>
 								</section>
